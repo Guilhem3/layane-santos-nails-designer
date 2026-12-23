@@ -1,0 +1,157 @@
+/* ==========================================================================
+   Design System Tokens — Layane Santos Nails Designer
+   Vantora Digital / Produção 03 — Editorial Luxury Beauty Direction
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Cormorant Fallback';
+  src: local('Georgia'), local('Times New Roman');
+  size-adjust: 92%;
+  ascent-override: 98%;
+  descent-override: 26%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Manrope Fallback';
+  src: local('Segoe UI'), local('Arial');
+  size-adjust: 102%;
+  ascent-override: 95%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+
+:root,
+[data-theme="marfim-dourado"] {
+  /* Core Palette (Confirmed Brand Identity — Briefing) */
+  --color-ivory: #FAF8F3;
+  --color-ivory-soft: #F4EFE6;
+  --color-champagne: #E8DCC9;
+  --color-champagne-light: #F1E9DC;
+  --color-gold: #B59A60;
+  --color-gold-light: #C9B17B;
+  --color-bronze: #79634D;
+  --color-bronze-dark: #5A4837;
+  --color-ebony: #211D19;
+  --color-ebony-soft: #2E2924;
+
+  /* Semantic Surface & Text Tokens */
+  --bg-page: var(--color-ivory);
+  --bg-surface: var(--color-ivory-soft);
+  --bg-accent: var(--color-champagne-light);
+  --bg-inverse: var(--color-ebony);
+  --bg-header: rgba(250, 248, 243, 0.94);
+
+  --text-primary: var(--color-ebony);
+  --text-secondary: var(--color-bronze-dark);
+  --text-muted: #6C5742; /* >= 6.4:1 on #FAF8F3 and >= 5.9:1 on #F4EFE6 */
+  --text-inverse: var(--color-ivory);
+  --text-inverse-muted: var(--color-champagne);
+
+  --border-subtle: rgba(33, 29, 25, 0.12);
+  --border-medium: rgba(33, 29, 25, 0.24);
+  --border-gold: rgba(181, 154, 96, 0.52);
+  --border-inverse: rgba(232, 220, 201, 0.22);
+
+  /* Vantora Demo Bar Tokens (Harmonized with Client Luxury Palette) */
+  --demo-bg: #1B1714;
+  --demo-surface: #28231E;
+  --demo-ink: #FAF8F3;
+  --demo-muted: #DFD2BE;
+  --demo-accent: #C9B17B;
+  --demo-border: rgba(201, 177, 123, 0.26);
+  --demo-stage-bg: #EAE2D5;
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope', 'Manrope Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: clamp(1.375rem, 1.15rem + 0.8vw, 1.875rem);
+  --text-xl: clamp(1.875rem, 1.45rem + 1.5vw, 2.75rem);
+  --text-2xl: clamp(2.35rem, 1.7rem + 2.4vw, 3.75rem);
+  --text-hero: clamp(2.75rem, 1.95rem + 3.4vw, 5rem);
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: clamp(4.5rem, 3rem + 5vw, 8rem);
+
+  /* Layout */
+  --container-max: 1240px;
+  --container-gutter: clamp(1.25rem, 1rem + 2vw, 3rem);
+  --header-height: 76px;
+  --demo-bar-height: 0px;
+
+  /* Motion (Emil Design Engineering curves & asymmetric timings) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --duration-fast: 160ms;
+  --duration-exit: 180ms;
+  --duration-base: 240ms;
+  --duration-slow: 460ms;
+
+  /* Focus Ring */
+  --focus-ring: 2px solid var(--color-bronze-dark);
+  --focus-ring-inverse: 2px solid var(--color-gold-light);
+}
+
+/* Proposta Tonal 02 (Prévia Vantora): Champagne Quente */
+[data-theme="champagne-quente"] {
+  --color-ivory: #FBF6EE;
+  --color-ivory-soft: #F2E7D7;
+  --color-champagne: #E4D2B8;
+  --color-champagne-light: #EFE2CE;
+  --color-gold: #AC8D4F;
+  --color-gold-light: #CEB379;
+  --color-bronze: #6E563F;
+  --color-bronze-dark: #4F3C2B;
+  --color-ebony: #261E18;
+  --color-ebony-soft: #352B23;
+
+  --bg-page: var(--color-ivory);
+  --bg-surface: var(--color-ivory-soft);
+  --bg-accent: var(--color-champagne-light);
+  --bg-inverse: var(--color-ebony);
+  --bg-header: rgba(251, 246, 238, 0.94);
+
+  --text-primary: var(--color-ebony);
+  --text-secondary: var(--color-bronze-dark);
+  --text-muted: #654E39;
+  --demo-stage-bg: #E6DAC8;
+}
+
+/* Proposta Tonal 03 (Prévia Vantora): Branco Galeria & Bronze */
+[data-theme="branco-galeria"] {
+  --color-ivory: #FFFFFF;
+  --color-ivory-soft: #F7F4EE;
+  --color-champagne: #EAE1D3;
+  --color-champagne-light: #F3EDE3;
+  --color-gold: #A98E56;
+  --color-gold-light: #CBB37C;
+  --color-bronze: #705C49;
+  --color-bronze-dark: #524234;
+  --color-ebony: #1E1B18;
+  --color-ebony-soft: #2D2823;
+
+  --bg-page: var(--color-ivory);
+  --bg-surface: var(--color-ivory-soft);
+  --bg-accent: var(--color-champagne-light);
+  --bg-inverse: var(--color-ebony);
+  --bg-header: rgba(255, 255, 255, 0.95);
+
+  --text-primary: var(--color-ebony);
+  --text-secondary: var(--color-bronze-dark);
+  --text-muted: #665341;
+  --demo-stage-bg: #ECE7DF;
+}
